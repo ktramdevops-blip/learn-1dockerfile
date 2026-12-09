@@ -11,7 +11,7 @@ RUN dnf install nginx -y
 
 RUN rm -rf /usr/share/nginx/html/*
 
-COPY teaching-registration/teaching-registration/data/ /usr/share/nginx/html/
+COPY teaching-registration/teaching-registration/ /usr/share/nginx/html/
 
 EXPOSE 80
 
