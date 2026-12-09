@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrations | Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <span class="brand">Registrations</span>
+      <nav>
+        <a href="/api/registrations.csv">Download CSV</a>
+        <button class="btn-outline" id="logoutBtn" type="button">Logout</button>
+      </nav>
+    </div>
+  </header>
+  <main class="section">
+    <div class="wrap">
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search name, course or mobile">
+        <span id="count" class="count"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Name</th><th>Course</th><th>Qualification</th><th>Mobile</th><th>Demo Date</th><th>Demo Time</th><th></th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p id="empty" class="sub" hidden>No registrations yet.</p>
+    </div>
+  </main>
+  <script src="js/admin.js"></script>
+</body>
+</html>

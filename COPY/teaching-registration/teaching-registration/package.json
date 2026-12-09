@@ -1,0 +1,14 @@
+{
+  "name": "teaching-registration",
+  "version": "1.0.0",
+  "description": "Landing page and online demo-class registration with admin login",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

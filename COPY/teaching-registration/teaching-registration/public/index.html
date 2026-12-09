@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Demo Class | K. Thulasi Ram</title>
+  <meta name="description" content="Register for a free demo class in Web Development, React.js, Python and Data Analysis.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">K. Thulasi Ram</a>
+      <nav>
+        <a href="#courses">Courses</a>
+        <a href="#register">Register</a>
+        <a class="btn-outline" href="login.html">Admin Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Free Demo Class</p>
+        <h1>Learn Programming the Practical Way</h1>
+        <p class="lead">Clear, step-by-step lessons in web development, Python and data analysis, taught by an MCA graduate with industry and classroom experience.</p>
+        <a class="btn" href="#register">Book Your Free Demo</a>
+      </div>
+    </section>
+
+    <section id="courses" class="section">
+      <div class="wrap">
+        <h2>Courses</h2>
+        <div class="cards">
+          <div class="card"><h3>Web Development</h3><p>HTML, CSS and JavaScript from the basics to real pages.</p></div>
+          <div class="card"><h3>React.js</h3><p>Build modern, responsive user interfaces with components.</p></div>
+          <div class="card"><h3>Python Programming</h3><p>Logic building and programming fundamentals made simple.</p></div>
+          <div class="card"><h3>Data Analysis</h3><p>Pandas and NumPy with hands-on practice.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="register" class="section alt">
+      <div class="wrap narrow">
+        <h2>Register for a Demo Class</h2>
+        <p class="sub">Fill in your details and choose a time that suits you.</p>
+
+        <form id="regForm" novalidate>
+          <div class="field">
+            <label for="name">Student Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <small class="err" data-for="name"></small>
+          </div>
+          <div class="field">
+            <label for="course">Course</label>
+            <select id="course" name="course" required><option value="">Select course</option></select>
+            <small class="err" data-for="course"></small>
+          </div>
+          <div class="field">
+            <label for="qualification">Qualification</label>
+            <select id="qualification" name="qualification" required><option value="">Select qualification</option></select>
+            <small class="err" data-for="qualification"></small>
+          </div>
+          <div class="field">
+            <label for="mobile">Mobile Number</label>
+            <input id="mobile" name="mobile" type="tel" inputmode="numeric" placeholder="10-digit number" autocomplete="tel" required>
+            <small class="err" data-for="mobile"></small>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="demoDate">Demo Date</label>
+              <input id="demoDate" name="demoDate" type="date" required>
+              <small class="err" data-for="demoDate"></small>
+            </div>
+            <div class="field">
+              <label for="demoTime">Demo Timing</label>
+              <select id="demoTime" name="demoTime" required><option value="">Select time</option></select>
+              <small class="err" data-for="demoTime"></small>
+            </div>
+          </div>
+          <button class="btn full" type="submit" id="submitBtn">Register Now</button>
+          <p id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© <span id="year"></span> K. Thulasi Ram &nbsp;•&nbsp; Chennai, India &nbsp;•&nbsp; +91-8019794808 &nbsp;•&nbsp; purushottamc38@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="js/register.js"></script>
+</body>
+</html>
