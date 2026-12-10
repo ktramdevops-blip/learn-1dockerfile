@@ -1,4 +1,5 @@
 FROM almalinux:9
-ADD sample-4.tar /temp/
-# ADD https://github.com/ktramdevops-blip/learn-1dockerfile/tree/main/COPY/teaching-registration/teaching-registration /temp/
+# ADD sample-4.tar /temp/
+ADD https://raw.githubusercontent.com/daws-92s/expense-documentation/refs/heads/main/02-backend.md /temp/
+ADD sample-4.tar
 CMD ["sleep","120"]
