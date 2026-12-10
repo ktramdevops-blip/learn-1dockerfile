@@ -5,7 +5,7 @@
 # to avid that we have to add the adduser username(optional)
 
 FROM almalinux:9
-RUN denf install nginx -y
+RUN dnf install nginx -y
 RUN useradd roboshop
 USER roboshop
 CMD ["sleep", "2000"]
