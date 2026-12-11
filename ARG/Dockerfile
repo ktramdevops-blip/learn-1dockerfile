@@ -1,7 +1,6 @@
 FROM almalinux:9
-ARG course = "Devops" \
+ARG course="Devops" \
      trainer="Siva" \
-     duration="120hrs" \
-CMD ["sleep","1200"]
-RUN echo "course is ${course} and trainer is ${trainer}"
-      
+     duration="120hrs" 
+     RUN echo "course is ${course} and trainer is ${trainer}, months ${duration}"
+     CMD ["sleep","1200"]
