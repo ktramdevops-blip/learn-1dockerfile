@@ -22,8 +22,8 @@
 # case 3 some special cases ARG is the first instruction let see code below
 # through the command line we can pass the argumenrts 
 
-ARG version
-FROM almalinux:${version:9}
+ARG version=9
+FROM almalinux:${version}
 ARG course="Devops-Engineer" \
     trainer="thulasi" \
     duration="120hrs"
