@@ -8,11 +8,13 @@
 
 # within the container we can access the values 
 FROM almalinux:9
+
 ARG course="Devops-Engineer" \
     trainer="thulasi" \
     duration="120hrs"
 
-ENV course=${course} \   
+ENV course=${course} \
     trainer=${trainer} \
-CMD ["sleep", "200"]    
+    duration=${duration}
 
+CMD ["sleep", "200"]
