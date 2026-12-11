@@ -23,7 +23,11 @@
 # through the command line we can pass the argumenrts 
 
 ARG version=9
+
 FROM almalinux:${version}
+
+ARG version
+
 ARG course="Devops-Engineer" \
     trainer="thulasi" \
     duration="120hrs"
@@ -31,7 +35,9 @@ ARG course="Devops-Engineer" \
 ENV course=${course} \
     trainer=${trainer} \
     duration=${duration}
-RUN echo "course is: ${course} and trainer is:  ${trainer}, months: ${duration}, version: ${version}"    
-CMD ["sleep", "200"]    
+
+RUN echo "course is: ${course} and trainer is: ${trainer}, months: ${duration}, version: ${version}"
+
+CMD ["sleep", "200"]  
 
 
